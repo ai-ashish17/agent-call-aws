@@ -1,9 +1,7 @@
 import { openai } from "@ai-sdk/openai";
 import { Agent } from "@mastra/core/agent";
-import { weatherTool } from "../tools/weather-tool";
 import { Memory } from "@mastra/memory";
 import { MCPClient } from "@mastra/mcp";
-import path from "path";
 import { LibSQLStore } from "@mastra/libsql";
 
 const mcp = new MCPClient({
