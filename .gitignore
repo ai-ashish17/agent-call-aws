@@ -8,3 +8,8 @@ dist
 *.db-*
 .netlify
 .vercel
+.cursor
+.cursorignore
+.cursor/
+.cursor/rules
+.cursor/mcp.json
