@@ -67,7 +67,7 @@ const getWeather = async (location: string) => {
   };
 };
 
-function getWeatherCondition(code: number): string {
+export function getWeatherCondition(code: number): string {
   const conditions: Record<number, string> = {
     0: 'Clear sky',
     1: 'Mainly clear',
